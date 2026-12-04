@@ -82,6 +82,13 @@ content:
         type: image
         options:
           media: column_images
+      - name: eyecatch_alt
+        label: アイキャッチの代替テキスト
+        type: string
+      - name: preserve_eyecatch
+        label: アイキャッチ全体を表示する（切り取りなし）
+        type: boolean
+        default: false
       - name: pickup
         label: PICK UPに表示する
         type: boolean
@@ -92,6 +99,14 @@ content:
         default: false
       - name: show_article_cta
         label: 記事途中CTAを表示する
+        type: boolean
+        default: false
+      - name: article_cta_after
+        label: 記事途中CTAの挿入段落数（0は既存の本文末）
+        type: number
+        default: 0
+      - name: related_articles_in_order
+        label: 指定した関連記事の順序を維持する
         type: boolean
         default: false
       - name: related_articles
@@ -118,6 +133,8 @@ content:
               label: 人事制度
             - name: retention-development
               label: 定着・育成
+            - name: recruitment-consulting
+              label: 採用コンサルティング
             - name: recruitment-strategy
               label: 採用戦略・求人
       - name: seo_title
@@ -131,6 +148,10 @@ content:
         type: image
         options:
           media: column_images
+      - name: article_ogp
+        label: 記事専用のOGP画像を使用する
+        type: boolean
+        default: false
       - name: body
         label: 本文
         type: rich-text
