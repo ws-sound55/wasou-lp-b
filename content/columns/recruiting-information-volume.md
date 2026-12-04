@@ -12,7 +12,7 @@ eyecatch_alt: "求人を出しても応募が来ない会社に足りない情�
 preserve_eyecatch: true
 pickup: true
 wasou_view: true
-show_article_cta: true
+show_article_cta: false
 article_cta_after: 22
 related_articles: ["family-business-recruiting-concept", "why-no-applicants", "family-business-recruiting-message"]
 related_articles_in_order: true
